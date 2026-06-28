@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact &amp; Book — ClearPath Health</title>
+  <link rel="stylesheet" href="styles.css">
+
+  <!-- Google Tag Manager -->
+  <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+  new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+  j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+  'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+  })(window,document,'script','dataLayer','GTM-TM2RWMN2');</script>
+  <!-- End Google Tag Manager -->
+
+  <!-- GA4 -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-82V7DQNVG4"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-82V7DQNVG4');
+  </script>
+</head>
+<body>
+
+  <!-- Google Tag Manager (noscript) -->
+  <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-TM2RWMN2"
+  height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+  <!-- End Google Tag Manager (noscript) -->
+
+  <!-- ── Navigation ───────────────────── -->
+  <nav class="nav">
+    <div class="container">
+      <div class="nav__inner">
+        <a href="index.html" class="nav__logo" data-nav-link>
+          <span class="nav__logo-mark">
+            <svg viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M8 2v12M2 8h12" stroke="#ffffff" stroke-width="2.5" stroke-linecap="round"/>
+            </svg>
+          </span>
+          ClearPath Health
+        </a>
+        <div class="nav__links">
+          <a href="index.html"    class="nav__link" data-nav-link>Home</a>
+          <a href="services.html" class="nav__link" data-nav-link>Services</a>
+          <a href="contact.html"  class="nav__link nav__link--active" data-nav-link>Contact</a>
+        </div>
+        <a href="contact.html" class="btn btn--primary btn--sm nav__cta" data-cta>Book Appointment</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ── Page Hero ─────────────────────── -->
+  <section class="page-hero">
+    <div class="container">
+      <p class="eyebrow" style="color:rgba(203,232,232,0.7); margin-bottom:0.6rem;">Get In Touch</p>
+      <h1 class="page-hero__title">Book an Appointment</h1>
+      <p class="page-hero__subtitle">New and returning patients welcome. We typically respond within one business day.</p>
+    </div>
+  </section>
+
+  <!-- ── Contact Section ───────────────── -->
+  <section class="section section--cream">
+    <div class="container">
+      <div class="contact-layout">
+
+        <!-- Form -->
+        <div class="contact-form">
+          <h3>Send Us a Message</h3>
+          <form id="contact-form" novalidate>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label class="form-label" for="first-name">First Name</label>
+                <input class="form-input" type="text" id="first-name" name="first_name" placeholder="Jane" required>
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="last-name">Last Name</label>
+                <input class="form-input" type="text" id="last-name" name="last_name" placeholder="Doe" required>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label class="form-label" for="email">Email Address</label>
+                <input class="form-input" type="email" id="email" name="email" placeholder="jane@example.com" required>
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="phone">Phone Number</label>
+                <input class="form-input" type="tel" id="phone" name="phone" placeholder="(503) 555-0100">
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="specialty">Specialty / Reason for Visit</label>
+              <div class="form-select-wrap">
+                <select class="form-select" id="specialty" name="specialty" required>
+                  <option value="" disabled selected>Select a specialty…</option>
+                  <option value="primary_care">Primary Care</option>
+                  <option value="cardiology">Cardiology</option>
+                  <option value="pediatrics">Pediatrics</option>
+                  <option value="orthopedics">Orthopedics</option>
+                  <option value="mental_health">Mental Health</option>
+                  <option value="preventive_wellness">Preventive &amp; Wellness</option>
+                  <option value="not_sure">Not Sure — Help Me Find the Right Provider</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="message">Message</label>
+              <textarea class="form-textarea" id="message" name="message" placeholder="Tell us a bit about what's going on. Any detail helps us prepare for your visit."></textarea>
+            </div>
+
+            <div class="form-actions">
+              <button type="submit" class="btn btn--primary" data-cta>Send Message</button>
+            </div>
+
+          </form>
+        </div>
+
+        <!-- Sidebar -->
+        <aside class="contact-sidebar">
+
+          <div class="contact-card">
+            <p class="contact-card__heading">Main Clinic</p>
+            <div class="contact-item">
+              <div class="contact-item__icon">📍</div>
+              <div>
+                <span class="contact-item__label">Address</span>
+                <span class="contact-item__value">2847 Meridian Blvd, Suite 300<br>Portland, OR 97201</span>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-item__icon">📞</div>
+              <div>
+                <span class="contact-item__label">Phone</span>
+                <span class="contact-item__value"><a href="tel:5038429100">(503) 842-9100</a></span>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-item__icon">📠</div>
+              <div>
+                <span class="contact-item__label">Fax</span>
+                <span class="contact-item__value">(503) 842-9199</span>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-item__icon">✉️</div>
+              <div>
+                <span class="contact-item__label">Email</span>
+                <span class="contact-item__value"><a href="mailto:hello@clearpathhealth.com">hello@clearpathhealth.com</a></span>
+              </div>
+            </div>
+          </div>
+
+          <div class="contact-card">
+            <p class="contact-card__heading">Clinic Hours</p>
+            <table class="hours-table">
+              <tbody>
+                <tr><td>Monday</td><td>8:00 am – 6:00 pm</td></tr>
+                <tr><td>Tuesday</td><td>8:00 am – 6:00 pm</td></tr>
+                <tr><td>Wednesday</td><td>8:00 am – 7:00 pm</td></tr>
+                <tr><td>Thursday</td><td>8:00 am – 6:00 pm</td></tr>
+                <tr><td>Friday</td><td>8:00 am – 5:00 pm</td></tr>
+                <tr><td>Saturday</td><td>9:00 am – 1:00 pm</td></tr>
+                <tr><td>Sunday</td><td>Closed</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="contact-card">
+            <p class="contact-card__heading">Other Locations</p>
+            <div class="contact-item">
+              <div class="contact-item__icon">📍</div>
+              <div>
+                <span class="contact-item__label">Lake Oswego</span>
+                <span class="contact-item__value">540 Boones Ferry Rd, Lake Oswego, OR 97035</span>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-item__icon">📍</div>
+              <div>
+                <span class="contact-item__label">Beaverton</span>
+                <span class="contact-item__value">11900 SW Allen Blvd, Beaverton, OR 97005</span>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-item__icon">📍</div>
+              <div>
+                <span class="contact-item__label">Gresham</span>
+                <span class="contact-item__value">1720 NE Division St, Gresham, OR 97030</span>
+              </div>
+            </div>
+          </div>
+
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Footer ────────────────────────── -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <a href="index.html" class="footer__logo" data-nav-link>
+            <span class="footer__logo-mark">
+              <svg viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M7 1v12M1 7h12" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round"/>
+              </svg>
+            </span>
+            ClearPath Health
+          </a>
+          <p class="footer__tagline">Integrated, whole-person healthcare for Portland families since 2006.</p>
+          <p class="footer__phone">(503) 842-9100</p>
+        </div>
+        <div>
+          <p class="footer__col-title">Pages</p>
+          <ul class="footer__links">
+            <li><a href="index.html"    class="footer__link" data-nav-link>Home</a></li>
+            <li><a href="services.html" class="footer__link" data-nav-link>Services</a></li>
+            <li><a href="contact.html"  class="footer__link" data-nav-link>Contact Us</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="footer__col-title">Specialties</p>
+          <ul class="footer__links">
+            <li><a href="services.html" class="footer__link">Primary Care</a></li>
+            <li><a href="services.html" class="footer__link">Cardiology</a></li>
+            <li><a href="services.html" class="footer__link">Pediatrics</a></li>
+            <li><a href="services.html" class="footer__link">Mental Health</a></li>
+            <li><a href="services.html" class="footer__link">Orthopedics</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="footer__col-title">Contact</p>
+          <ul class="footer__links">
+            <li><span class="footer__link">2847 Meridian Blvd, Suite 300</span></li>
+            <li><span class="footer__link">Portland, OR 97201</span></li>
+            <li><a href="tel:5038429100" class="footer__link">(503) 842-9100</a></li>
+            <li><a href="mailto:hello@clearpathhealth.com" class="footer__link">hello@clearpathhealth.com</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p class="footer__copy">© 2026 ClearPath Health. All rights reserved. This is a fictional clinic for demonstration purposes.</p>
+        <div class="footer__legal">
+          <a href="#">Privacy Policy</a>
+          <a href="#">HIPAA Notice</a>
+          <a href="#">Accessibility</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="tracking.js"></script>
+</body>
+</html>
